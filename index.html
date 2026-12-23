@@ -24,6 +24,11 @@
   th{color:var(--sun);font-weight:600}
   .box{background:var(--night2);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:0 0 20px}
   footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:14.5px}
+  .lang{display:flex;gap:8px;margin:0 0 28px;font-size:14.5px}
+  .lang a,.lang span{padding:5px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none}
+  .lang a{color:var(--dim)}
+  .lang a:hover{color:var(--bone);border-color:var(--dim)}
+  .lang span{color:var(--night);background:var(--sun);border-color:var(--sun);font-weight:600}
   @media(max-width:560px){.wrap{padding:36px 18px 72px}h1{font-size:25px}table{font-size:14.5px}}
 </style>
 </head>
@@ -43,6 +48,8 @@
   <h1>Informativa sulla privacy</h1>
 </header>
 <p class="upd">Onda Radio · ultimo aggiornamento: 23 dicembre 2026</p>
+<nav class="lang"><span>Italiano</span><a href="en/" hreflang="en" lang="en">English</a></nav>
+
 
 <div class="box">
 <p style="margin:0"><strong>In breve.</strong> Onda Radio non richiede registrazione, non crea account e non raccoglie dati
